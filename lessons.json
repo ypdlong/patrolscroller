@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-24T11:02:42.985Z",
+ "updated": "2026-12-24T11:06:28.739Z",
  "practiceTest": false,
  "reset": {
   "progress": 1796344113139,
@@ -27,7 +27,10 @@
   "cs": {},
   "crt": {},
   "crp": {},
-  "cap": {},
+  "cap": {
+   "opens": "2027-03-15",
+   "k": "b9a072f/D6UE5fVHaiOOk1faKaHhGS73IxYxTbwvqMA="
+  },
   "ci": {
    "opens": "2027-02-04",
    "k": "TGzlalr3Xd0ZEWxdkATUVgml+9KvgZqlirbAzSbProw="
@@ -38,7 +41,10 @@
   },
   "crw": {},
   "dp": {},
-  "dv": {},
+  "dv": {
+   "opens": "2027-03-17",
+   "k": "HVcoUcw2Mg6IoAI3QxOyreKfxmOlqXTEMdoSkbIxUcY="
+  },
   "eps": {
    "opens": "2027-01-05",
    "k": "Uod0yehoSva82RXBNw5ZDgTJKD9sxjqGLyWB0LEuJL0="
@@ -56,16 +62,31 @@
    "opens": "2027-01-27",
    "k": "AkA4cTB+PWkiFd5878FY65/2jKqbRr+R19OClJaOd3Q="
   },
-  "hc": {},
+  "hc": {
+   "opens": "2027-04-12",
+   "k": "BAbZWB5r0tJIyPB1NnO1XiDCpja5QgCqTAoYk3ebw90="
+  },
   "hs": {},
-  "ht": {},
+  "ht": {
+   "opens": "2027-04-13",
+   "k": "e+lWtZ79ag2sdf8kL/HzaEkPQLCnu9sN9yRPTYsT39s="
+  },
   "ii": {
    "opens": "2027-03-03",
    "k": "WfB/5Y2+zmdHVmGktMGKfjjjCG+wSCP8iB2QIjP1Klk="
   },
-  "jv": {},
-  "dr": {},
-  "mp": {},
+  "jv": {
+   "opens": "2027-03-24",
+   "k": "1BVtVvbPyt7VYPJNgM0uEwbX3Okl2N7N/EwjScGUNnU="
+  },
+  "dr": {
+   "opens": "2027-04-05",
+   "k": "mdqNdRZ+8G3T1D9c1RCqEZNjYnbc+k1ckcs3R/FpCkM="
+  },
+  "mp": {
+   "opens": "2027-03-19",
+   "k": "zqOvxwp42JLetO82W9FhUWVxSbNJ6K3KE/ulCDAHZtU="
+  },
   "mvl": {},
   "ohw": {
    "opens": "2027-01-14",
@@ -85,7 +106,10 @@
    "opens": "2027-02-10",
    "k": "Y79gTBOlNwZwnncw5gOWCXEXBOg8H/aho3+f5LdYssU="
   },
-  "sa": {},
+  "sa": {
+   "opens": "2027-03-22",
+   "k": "1IEjocrUGRU2nozx1htzH+J6n/DitgxaSQjeFbt64Bc="
+  },
   "tc": {},
   "tci": {},
   "tle": {},
