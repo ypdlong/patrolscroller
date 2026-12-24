@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-24T10:10:59.144Z",
+ "updated": "2026-12-24T11:02:42.985Z",
  "practiceTest": false,
  "reset": {
   "progress": 1796344113139,
@@ -11,16 +11,31 @@
    "on": true,
    "k": "rssPHCz0iWF8smhZv99RX9CcOPYuW3KhMcLBt3p48Ao="
   },
-  "assc": {},
+  "assc": {
+   "opens": "2027-02-01",
+   "k": "h8xYQf0BAJnHLj+e60v7CxPCkELsE0vp3Lb8xIQTqms="
+  },
   "cp": {},
-  "cde": {},
-  "cct": {},
+  "cde": {
+   "opens": "2027-01-11",
+   "k": "HRClCk8ymJphfahCGXVHHGfxLlbh+c3DWeKzWxSyh1I="
+  },
+  "cct": {
+   "opens": "2027-02-27",
+   "k": "+0UIrN+DuSIj1CssTKGBLlPNdyDOrMsFVDRFOJEAgpM="
+  },
   "cs": {},
   "crt": {},
   "crp": {},
   "cap": {},
-  "ci": {},
-  "cri": {},
+  "ci": {
+   "opens": "2027-02-04",
+   "k": "TGzlalr3Xd0ZEWxdkATUVgml+9KvgZqlirbAzSbProw="
+  },
+  "cri": {
+   "opens": "2027-01-19",
+   "k": "4By09xdr8ZvCPjDmYTgaZMnIzYm9W2KaqDjlJZSSesc="
+  },
   "crw": {},
   "dp": {},
   "dv": {},
@@ -29,23 +44,47 @@
    "k": "Uod0yehoSva82RXBNw5ZDgTJKD9sxjqGLyWB0LEuJL0="
   },
   "exp": {},
-  "fn": {},
-  "fa": {},
-  "fr": {},
+  "fn": {
+   "opens": "2027-01-25",
+   "k": "NKmEqhxMI6RxznHjVNhkdrjndKJiOOsnoDQgUp98vOI="
+  },
+  "fa": {
+   "opens": "2027-02-19",
+   "k": "bDIyGSLzTe4sEkIxgZ3FWfxJkoOGdBxzG4BkdbdGHaM="
+  },
+  "fr": {
+   "opens": "2027-01-27",
+   "k": "AkA4cTB+PWkiFd5878FY65/2jKqbRr+R19OClJaOd3Q="
+  },
   "hc": {},
   "hs": {},
   "ht": {},
-  "ii": {},
+  "ii": {
+   "opens": "2027-03-03",
+   "k": "WfB/5Y2+zmdHVmGktMGKfjjjCG+wSCP8iB2QIjP1Klk="
+  },
   "jv": {},
   "dr": {},
   "mp": {},
   "mvl": {},
-  "ohw": {},
+  "ohw": {
+   "opens": "2027-01-14",
+   "k": "sXZ8lJRZA09OIqOglYJ+YJvEdVJB6PpxxpIi77lScSY="
+  },
   "pt": {},
-  "pc": {},
-  "prc": {},
+  "pc": {
+   "opens": "2027-02-11",
+   "k": "6mMAdsp1e68uFtgcRaRAsKi7ZfEBnSUtE0TooY57Uwk="
+  },
+  "prc": {
+   "opens": "2027-02-15",
+   "k": "DoqXLJKYvttBGDm+ozrUry5Q1ru/Lf+hLL5cm+AZI4k="
+  },
   "rd": {},
-  "rcv": {},
+  "rcv": {
+   "opens": "2027-02-10",
+   "k": "Y79gTBOlNwZwnncw5gOWCXEXBOg8H/aho3+f5LdYssU="
+  },
   "sa": {},
   "tc": {},
   "tci": {},
