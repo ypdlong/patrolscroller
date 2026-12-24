@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-24T11:06:28.739Z",
+ "updated": "2026-12-24T11:12:24.517Z",
  "practiceTest": false,
  "reset": {
   "progress": 1796344113139,
@@ -15,7 +15,10 @@
    "opens": "2027-02-01",
    "k": "h8xYQf0BAJnHLj+e60v7CxPCkELsE0vp3Lb8xIQTqms="
   },
-  "cp": {},
+  "cp": {
+   "opens": "2027-06-01",
+   "k": "O4/Mh++YbmdJRWv4OdQbrwBRredzEaWhk3T6TD2zelw="
+  },
   "cde": {
    "opens": "2027-01-11",
    "k": "HRClCk8ymJphfahCGXVHHGfxLlbh+c3DWeKzWxSyh1I="
@@ -24,9 +27,18 @@
    "opens": "2027-02-27",
    "k": "+0UIrN+DuSIj1CssTKGBLlPNdyDOrMsFVDRFOJEAgpM="
   },
-  "cs": {},
-  "crt": {},
-  "crp": {},
+  "cs": {
+   "opens": "2027-04-14",
+   "k": "5iIQhqKl7Ckbxd+zmccugiNDS/zEgy1muH4Ydz0Iyb8="
+  },
+  "crt": {
+   "opens": "2027-05-19",
+   "k": "+VQ2KraVsNMnK6cycY2xHM6T/0jrZGaJ0uNT0nIi+CI="
+  },
+  "crp": {
+   "opens": "2027-05-20",
+   "k": "OwHUqiwFRPVLLZEN7QMUbmkAH1GE9O2fwLXIayWNPSM="
+  },
   "cap": {
    "opens": "2027-03-15",
    "k": "b9a072f/D6UE5fVHaiOOk1faKaHhGS73IxYxTbwvqMA="
@@ -39,8 +51,14 @@
    "opens": "2027-01-19",
    "k": "4By09xdr8ZvCPjDmYTgaZMnIzYm9W2KaqDjlJZSSesc="
   },
-  "crw": {},
-  "dp": {},
+  "crw": {
+   "opens": "2027-05-12",
+   "k": "uHJySwQNEF3i9mcBF5QlyrXih1OFMjsw8f7AAk39PrM="
+  },
+  "dp": {
+   "opens": "2027-04-16",
+   "k": "okaFHc0t91GMZwO0KE/MAmASUymJvwxpVMaNhD81X9E="
+  },
   "dv": {
    "opens": "2027-03-17",
    "k": "HVcoUcw2Mg6IoAI3QxOyreKfxmOlqXTEMdoSkbIxUcY="
@@ -49,7 +67,10 @@
    "opens": "2027-01-05",
    "k": "Uod0yehoSva82RXBNw5ZDgTJKD9sxjqGLyWB0LEuJL0="
   },
-  "exp": {},
+  "exp": {
+   "opens": "2027-05-17",
+   "k": "nN5A8QG3URBgJYRVDIulpQVIO+bdFKuz1zB6GXoNvF8="
+  },
   "fn": {
    "opens": "2027-01-25",
    "k": "NKmEqhxMI6RxznHjVNhkdrjndKJiOOsnoDQgUp98vOI="
@@ -66,7 +87,10 @@
    "opens": "2027-04-12",
    "k": "BAbZWB5r0tJIyPB1NnO1XiDCpja5QgCqTAoYk3ebw90="
   },
-  "hs": {},
+  "hs": {
+   "opens": "2027-05-05",
+   "k": "WRJAqqxHsOLUV3BqjPBjJc8yD02LIXzOPzo0P+d10IE="
+  },
   "ht": {
    "opens": "2027-04-13",
    "k": "e+lWtZ79ag2sdf8kL/HzaEkPQLCnu9sN9yRPTYsT39s="
@@ -87,12 +111,18 @@
    "opens": "2027-03-19",
    "k": "zqOvxwp42JLetO82W9FhUWVxSbNJ6K3KE/ulCDAHZtU="
   },
-  "mvl": {},
+  "mvl": {
+   "opens": "2027-04-19",
+   "k": "rexwnB7p4LCCI6W58+zkVZk30kdmQOomlmLLM+0SuyI="
+  },
   "ohw": {
    "opens": "2027-01-14",
    "k": "sXZ8lJRZA09OIqOglYJ+YJvEdVJB6PpxxpIi77lScSY="
   },
-  "pt": {},
+  "pt": {
+   "opens": "2027-06-07",
+   "k": "2nQ4OBJ6htCUXdVBt0YriZvXFlwCDWyhwmmkOaAj7O0="
+  },
   "pc": {
    "opens": "2027-02-11",
    "k": "6mMAdsp1e68uFtgcRaRAsKi7ZfEBnSUtE0TooY57Uwk="
@@ -101,7 +131,10 @@
    "opens": "2027-02-15",
    "k": "DoqXLJKYvttBGDm+ozrUry5Q1ru/Lf+hLL5cm+AZI4k="
   },
-  "rd": {},
+  "rd": {
+   "opens": "2027-05-10",
+   "k": "bL/ntyV3Hd0W33ZpJV1Zj7btwSYmVqq5Pxjwv9BPBTQ="
+  },
   "rcv": {
    "opens": "2027-02-10",
    "k": "Y79gTBOlNwZwnncw5gOWCXEXBOg8H/aho3+f5LdYssU="
@@ -110,9 +143,21 @@
    "opens": "2027-03-22",
    "k": "1IEjocrUGRU2nozx1htzH+J6n/DitgxaSQjeFbt64Bc="
   },
-  "tc": {},
-  "tci": {},
-  "tle": {},
-  "tp": {}
+  "tc": {
+   "opens": "2027-05-03",
+   "k": "0yIaWBBRXl9gtzFZBMb/fcBjQxJnx/9LBUherANksvQ="
+  },
+  "tci": {
+   "opens": "2027-04-21",
+   "k": "lm6JjLovhgav0aWD0eau4pZ0lb0wELicYMDMzCN+vlQ="
+  },
+  "tle": {
+   "opens": "2027-04-26",
+   "k": "cLgY+2pMb3tDio0K2Zc6ite3yV7rtL1uZu9/ZVSBw98="
+  },
+  "tp": {
+   "opens": "2027-05-06",
+   "k": "N7qkoHEgiJmPB036woCAfsuNocOT4ZUur33CD67z7jU="
+  }
  }
 }
